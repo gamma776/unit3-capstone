@@ -37,6 +37,7 @@ this.age = age;
 this.name = nonMusician;
 isActive = false;
 avgSongLength = 0;
+count++;
 }
 
 
@@ -79,9 +80,7 @@ this.isActive = isActive;
 public void setAvgSongLength(double avgSongLength) {
 this.avgSongLength = avgSongLength;
 }
-public void getCount() {
-return count;
-}
+
 
 
 }
