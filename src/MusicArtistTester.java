@@ -9,7 +9,7 @@ testartist.setName("bob");
 System.out.println(testartist.getName());
 
 
-System.out.println(getCount());
+
 
 
 
